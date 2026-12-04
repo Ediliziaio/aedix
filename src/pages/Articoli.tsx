@@ -121,11 +121,11 @@ const articles = [
   },
   {
     slug: "enterprise-ai-build-vs-buy-2026",
-    title: "Enterprise AI: build vs buy, come scelgono medie e grandi imprese nel 2026",
-    excerpt: "Sviluppare l'AI in casa o comprarla? È una decisione da centinaia di migliaia di euro. La matrice decisionale in 5 variabili, i costi reali su 3 anni e come evitare il lock-in.",
+    title: "AI enterprise nel 2027: sviluppare o acquistare la soluzione?",
+    excerpt: "Confronta sviluppo e prodotti AI con requisiti verificabili, costi complessivi, prove pilota e una scheda di decisione per il 2027.",
     category: "Enterprise",
     date: "5 Lug 2026",
-    readTime: "11 min",
+    readTime: "14 min",
     image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80",
   },
   {

@@ -1,4 +1,5 @@
 import { useState, useRef } from "react";
+import { Link } from "react-router-dom";
 import { motion, useInView } from "framer-motion";
 import { Mail, MapPin, Phone, Send, Building2, Clock, MessageCircle, ChevronDown } from "lucide-react";
 import Layout from "@/components/Layout";
@@ -16,8 +17,8 @@ const FadeIn = ({ children, delay = 0, className = "" }: { children: React.React
 };
 
 const faqs = [
-  { q: "Quanto costa?", a: "Dipende dal servizio. Le piattaforme SaaS partono da €200/mese. Il marketing ha pacchetti su misura in base ai tuoi obiettivi. Contattaci per un preventivo personalizzato — è gratuito." },
-  { q: "Quanto ci vuole per partire?", a: "Le piattaforme SaaS si configurano in 3-5 giorni. Gli agenti AI sono operativi in 7-14 giorni. Le campagne marketing partono entro 2 settimane dall'onboarding." },
+  { q: "Quanto costa?", a: "Dipende dal servizio. Per valutare il costo servono il processo da migliorare, i sistemi già usati e le attività richieste. Possiamo partire da queste informazioni per chiarire il perimetro del progetto e le voci da confrontare." },
+  { q: "Quanto ci vuole per partire?", a: "I tempi dipendono da integrazioni, informazioni disponibili e verifiche necessarie. Il primo confronto serve a individuare cosa manca per preparare un piano di avvio concreto." },
   { q: "Siete affidabili?", a: "Usiamo le stesse piattaforme sulle nostre imprese. Se non funzionassero, noi per primi avremmo un problema. Ogni strumento che proponiamo è testato internamente prima ancora di diventare un prodotto." },
   { q: "Funziona anche per il mio settore?", a: "Le nostre piattaforme e agenti AI sono progettati per qualsiasi PMI italiana. Automazione, AI e marketing digitale si applicano a ogni settore. Parliamone." },
   { q: "Posso provare prima di impegnarmi?", a: "Certo. Offriamo demo gratuite per tutte le piattaforme e periodi di test. Se non vedi risultati, puoi interrompere quando vuoi." },
@@ -59,7 +60,7 @@ const Contatti = () => {
     <>
       <SEO
         title="Contatti AEDIX — Progetta il tuo sistema AI ibrido"
-        description="Compila il form e ti ricontattiamo entro 24 ore. Capiamo insieme quale sistema AI ibrido serve alla tua azienda. Nessun impegno, nessun costo."
+        description="Contatta AEDIX per un progetto AI in azienda. Descrivi il processo, i sistemi utilizzati e il risultato atteso: prepariamo il confronto sulle tue esigenze."
         path="/contatti"
         jsonLd={faqSchema}
       />
@@ -70,7 +71,7 @@ const Contatti = () => {
           <FadeIn>
             <div className="flex flex-wrap gap-6 mb-10">
               {[
-                { icon: <Clock size={16} />, text: "Rispondiamo entro 4 ore in media" },
+                { icon: <Clock size={16} />, text: "Descrivi il processo da migliorare" },
                 { icon: <MessageCircle size={16} />, text: "Parli con una persona reale" },
                 { icon: <Send size={16} />, text: "Zero impegno, zero costo" },
               ].map((item, i) => (
@@ -92,12 +93,12 @@ const Contatti = () => {
           <FadeIn delay={0.08}>
             <h1 className="font-display font-bold leading-[1.08] tracking-[-2px] mb-6" style={{ fontSize: "clamp(36px, 5vw, 64px)" }}>
               Parliamo del tuo<br />
-              <span className="italic font-light text-primary">prossimo passo.</span>
+              <span className="italic font-light text-primary">progetto AI.</span>
             </h1>
           </FadeIn>
           <FadeIn delay={0.16}>
             <p className="text-[18px] text-[rgba(255,255,255,0.7)] max-w-[560px] font-light mb-20">
-              Compila il form e ti ricontatteremo entro 24 ore. Nessun impegno, nessun costo — solo una conversazione per capire quale sistema AI ibrido può fare la differenza nella tua azienda.
+              Compila il modulo per raccontarci il lavoro da migliorare, i programmi già utilizzati e le difficoltà del tuo team. Queste informazioni ci aiutano a preparare un confronto concreto sul progetto AI.
             </p>
           </FadeIn>
 
@@ -135,14 +136,27 @@ const Contatti = () => {
                   </div>
                 </div>
                 <div className="p-8 rounded-lg border border-primary/20 bg-primary/[0.05]">
-                  <h3 className="font-display text-[18px] font-semibold mb-3 text-primary">Risposta garantita</h3>
+                  <h3 className="font-display text-[18px] font-semibold mb-3 text-primary">Un confronto sul tuo processo</h3>
                   <p className="text-[14px] text-[rgba(255,255,255,0.65)] font-light leading-[1.7]">
-                    Ti ricontatteremo entro 24 ore lavorative. Nessun chatbot — parlerai con una persona reale del nostro team.
+                    Indica il referente del progetto e il canale di contatto nel modulo. Per chiarire dubbi sulle informazioni da inviare puoi usare anche email e telefono riportati qui sopra.
                   </p>
                 </div>
               </div>
             </FadeIn>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 px-6 lg:px-12" aria-labelledby="prepara-confronto-ai">
+        <div className="max-w-[1320px] mx-auto">
+          <h2 id="prepara-confronto-ai" className="font-display text-3xl font-semibold mb-6">Cosa preparare prima di parlare del progetto AI</h2>
+          <p className="max-w-3xl text-white/75 leading-relaxed mb-8">Non serve avere già scelto un software. È più utile descrivere un’attività concreta: come arriva una richiesta, chi la gestisce, quali informazioni consulta e quale risultato deve consegnare.</p>
+          <div className="grid gap-8 md:grid-cols-3 text-white/75 leading-relaxed">
+            <div><h3 className="text-xl font-semibold text-white mb-3">Il lavoro da migliorare</h3><p>Racconta dove si creano attese, passaggi ripetuti o correzioni. Un esempio di richiesta incompleta aiuta a capire il problema più di un elenco generico di funzioni. Indica anche chi dovrà controllare il risultato.</p></div>
+            <div><h3 className="text-xl font-semibold text-white mb-3">I sistemi già utilizzati</h3><p>Elenca gestionale, CRM, archivi e canali di contatto coinvolti. Per il primo confronto bastano nomi e descrizione dei collegamenti: non occorre inviare password, accessi o documenti riservati nel modulo.</p></div>
+            <div><h3 className="text-xl font-semibold text-white mb-3">Il risultato atteso</h3><p>Spiega cosa dovrebbe cambiare per il personale e come potresti verificarlo. Il progetto può iniziare da una bozza da revisionare o da una classificazione delle richieste, con una persona incaricata delle eccezioni.</p></div>
+          </div>
+          <p className="max-w-3xl text-white/75 leading-relaxed mt-8">Il confronto serve a distinguere ciò che si può valutare subito da ciò che richiede ulteriori informazioni o una prova. Le priorità possono essere aggiornare le fonti, chiarire il flusso di lavoro oppure confrontare strumenti diversi. Prima di decidere, puoi leggere la <Link to="/articoli/come-scegliere-fornitore-ai-pmi-italiana" className="text-primary underline">guida alla scelta del fornitore AI</Link> e la <Link to="/articoli/enterprise-ai-build-vs-buy-2026" className="text-primary underline">guida build o buy per il 2027</Link>.</p>
         </div>
       </section>
 
