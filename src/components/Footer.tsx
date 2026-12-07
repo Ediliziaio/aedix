@@ -54,6 +54,7 @@ const Footer = () => (
               { label: "Il Metodo", to: "/metodo" },
               { label: "Sicurezza & Conformità", to: "/sicurezza" },
               { label: "Chi Siamo", to: "/perche-noi" },
+              { label: "Il gruppo", to: "/gruppo" },
               { label: "Articoli", to: "/articoli" },
               { label: "Contatti", to: "/contatti" },
               { label: "Privacy", to: "/privacy" },

@@ -17,6 +17,7 @@ const ArticoloDettaglio = lazy(() => import("./pages/ArticoloDettaglio.tsx"));
 const Metodo = lazy(() => import("./pages/Metodo.tsx"));
 const SviluppoSoftwareAI = lazy(() => import("./pages/SviluppoSoftwareAI.tsx"));
 const Sicurezza = lazy(() => import("./pages/Sicurezza.tsx"));
+const Gruppo = lazy(() => import("./pages/Gruppo.tsx"));
 const Grazie = lazy(() => import("./pages/Grazie.tsx"));
 const Privacy = lazy(() => import("./pages/Privacy.tsx"));
 const Termini = lazy(() => import("./pages/Termini.tsx"));
@@ -85,6 +86,7 @@ const App = () => (
               <Route path="/metodo" element={<Metodo />} />
               <Route path="/sviluppo-software-ai" element={<SviluppoSoftwareAI />} />
               <Route path="/sicurezza" element={<Sicurezza />} />
+              <Route path="/gruppo" element={<Gruppo />} />
               <Route path="/articoli" element={<Articoli />} />
               <Route path="/articoli/:slug" element={<ArticoloDettaglio />} />
               <Route path="/grazie" element={<Grazie />} />
