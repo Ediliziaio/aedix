@@ -4,6 +4,7 @@ import { motion, useInView } from "framer-motion";
 import { ArrowLeft, Clock, Calendar, User } from "lucide-react";
 import Layout from "@/components/Layout";
 import SEO from "@/components/SEO";
+import GooglePreferiti from "@/components/GooglePreferiti";
 
 import { splitEditorialParagraphs as toParagraphs, renderEditorialInline } from "@/lib/editorialText";
 import { getArticleTopic, getRelatedArticleSlugs } from "@/data/articleTopics";
@@ -1366,6 +1367,8 @@ const ArticoloDettaglio = () => {
               {article.modifiedISO && article.modifiedISO !== article.publishedISO && <time dateTime={article.modifiedISO} className="text-xs text-white/60">Revisione {new Date(article.modifiedISO).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Rome" })}</time>}
             </div>
           </FadeIn>
+
+          <GooglePreferiti />
         </div>
       </section>
 
