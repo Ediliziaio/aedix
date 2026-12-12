@@ -15,7 +15,7 @@ export const articleTopics = [
     id: "costi",
     title: "Confrontare costi, fornitori e risultati",
     description: "Budget, ritorno atteso e scelte tra prodotto pronto e sviluppo su misura.",
-    slugs: ["quanto-costa-ai-pmi-italiana-guida-2026", "quanto-costa-sviluppare-software-ai", "roi-intelligenza-artificiale", "come-scegliere-fornitore-ai-pmi-italiana", "enterprise-ai-build-vs-buy-2026", "sviluppare-saas-ai-mvp-prodotto", "saas-verticale-vs-generico"],
+    slugs: ["quanto-costa-ai-pmi-italiana-guida-2026", "costo-flusso-ai-per-pratica-conclusa", "quanto-costa-sviluppare-software-ai", "roi-intelligenza-artificiale", "come-scegliere-fornitore-ai-pmi-italiana", "enterprise-ai-build-vs-buy-2026", "sviluppare-saas-ai-mvp-prodotto", "saas-verticale-vs-generico"],
   },
   {
     id: "governance",
