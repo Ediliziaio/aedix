@@ -21,12 +21,76 @@ const FadeIn = ({ children, delay = 0, className = "" }: { children: React.React
 
 const articleContent: Record<string, {
   title: string; category: string; date: string; readTime: string; author: string;
+  authorType?: "Person" | "Organization"; imageAlt?: string; imageCaption?: string;
   image: string; intro: string; sections: { heading: string; text: string }[]; quote?: string;
   metaTitle?: string; metaDescription?: string; publishedISO?: string; modifiedISO?: string;
   faqs?: { q: string; a: string }[];
   resources?: { href: string; title: string; description: string }[];
   cta?: { to: string; title: string; text: string; label: string };
 }> = {
+  "smistare-ticket-ai-test-prima-attivazione": {
+    "title": "Smistare i ticket con l’AI: come testare il flusso prima di attivarlo",
+    "metaTitle": "Smistare i ticket con l’AI: test prima del lancio | AEDIX",
+    "metaDescription": "Come collaudare lo smistamento dei ticket con l’AI: 40 casi fittizi, criteri di revisione umana e tre misure prima dell’attivazione.",
+    "category": "Automazione",
+    "date": "12 Dic 2026",
+    "publishedISO": "2026-12-12",
+    "readTime": "11 min",
+    "author": "Redazione AEDIX",
+    "authorType": "Organization",
+    "image": "https://www.aedix.it/images/articoli/smistare-ticket-ai-test-prima-attivazione.webp",
+    "imageAlt": "Cuffie da assistenza accanto a uno schermo e a un taccuino blu",
+    "imageCaption": "Immagine illustrativa generata con l’AI.",
+    "intro": "Per testare lo smistamento dei ticket con l’AI, parti da una casella di prova e confronta le assegnazioni proposte con quelle che farebbe il tuo team. Per ogni richiesta verifica tre cose: a quale coda appartiene, quale informazione sostiene la scelta e quando il sistema deve fermarsi. Non autorizzarlo a rispondere ai clienti durante il test. Il primo obiettivo è sapere quali ticket può assegnare senza aumentare i passaggi tra reparti e quali devono restare a una persona.",
+    "sections": [
+      {
+        "heading": "Parti da ciò che succede alla richiesta, non dal modello",
+        "text": "Una PMI che riceve richieste di assistenza in una casella comune può avere un problema molto preciso: una persona legge tutti i messaggi, capisce di che cosa parlano e li inoltra. Quando è assente, gli altri non sanno quali debbano passare prima. Il modello non serve a eliminare l’assistenza. Può essere utile a formalizzare il primo passaggio: leggere una richiesta, proporre la destinazione e spiegare su quale elemento si basa. La qualità va verificata in quel punto, con gli stessi criteri che useresti per un collega nuovo.\n\nUna società di manutenzione può avere code diverse per guasti, visite già concordate e documenti; un grossista può distinguere resi, stato dell’ordine e fatture. In entrambi i casi comincia dalle code reali. Se per l’ufficio due caselle portano le richieste alla stessa persona nello stesso modo, separarle per il solo test aggiunge una distinzione inutile. Individua il passaggio operativo che deve cambiare: per esempio, la persona che guarda il ticket per prima o le informazioni che trova al suo interno, non il testo della risposta finale.\n\nDisegna il percorso di una richiesta già conclusa, usando soltanto un caso simulato o un esempio ricostruito senza nomi veri. Segna il punto in cui qualcuno ha capito a chi inoltrarla, il punto in cui è arrivata una conferma e ciò che è successo se l’assegnazione era sbagliata. Non contare come due errori distinti un’unica assegnazione sbagliata che genera a sua volta due inoltri. Registra però entrambi gli inoltri, perché misurano il lavoro che quella scelta ha provocato dopo la prima decisione."
+      },
+      {
+        "heading": "Decidi a chi tocca intervenire nei casi normali",
+        "text": "Nel nostro esempio illustrativo un fornitore di apparecchiature per negozi ha tre code. La prima, Tecnica, segue problemi di funzionamento. La seconda, Pianificazione, cambia gli appuntamenti già concordati. La terza, Amministrazione, si occupa di documenti e fatture. Una quarta destinazione, Revisione, raccoglie i casi ambigui e quelli per cui non è prudente delegare la scelta. È una coda vera, assegnata a un ruolo, con tempi di presa in carico osservabili. Non deve essere la cartella in cui spariscono i ticket che il modello fatica a leggere.\n\nScrivi una scheda con tre colonne: quando usare la coda, quale dato basta per proporla, quale situazione porta a Revisione. Per Tecnica può bastare la descrizione di un malfunzionamento, ma non per dire che il prodotto è riparabile da remoto. Per Pianificazione può bastare la richiesta di spostare un appuntamento esistente, ma non per cambiare l’appuntamento. Per Amministrazione può bastare una richiesta di copia di fattura, ma non per mandare un allegato a un indirizzo nuovo. La distinzione impedisce a una classificazione corretta di diventare un’azione che nessuno ha autorizzato.\n\nDecidi anche cosa succede quando una richiesta contiene due intenti. «Il terminale non parte e devo spostare la visita di martedì» interessa sia Tecnica sia Pianificazione. Un team può scegliere una coda principale e un’etichetta secondaria, oppure mandare il caso alla persona di turno. Entrambe sono scelte sensate se la regola è scritta prima di misurare. Se cambi l’esito atteso dopo aver visto l’output, non stai più verificando il sistema contro un riferimento indipendente."
+      },
+      {
+        "heading": "Chiedi poche informazioni e controllale fuori dal modello",
+        "text": "La proposta può contenere quattro campi: coda suggerita, motivo breve, porzione del messaggio che giustifica il motivo e indicazione di revisione. A parte va conservato l’identificativo del ticket generato dal gestionale. Evita un campo libero in cui il modello possa ordinare a un altro sistema di procedere. Se propone una coda che non esiste o cita una frase assente dal messaggio, la proposta non deve passare come valida. Non è indispensabile che il motivo sia elegante: è indispensabile che un operatore possa confrontarlo con ciò che il cliente ha scritto.\n\nNel caso «Vorrei spostare l’intervento di martedì, perché il negozio sarà chiuso», la frase dà evidenza per Pianificazione. Se il messaggio dice soltanto «Potete cambiare la data?», senza indicare quale appuntamento né il servizio, il modello può suggerire un tema ma non dovrebbe presentare l’abbinamento come verificato. Non inventare codici o date per chiudere il campo. La stessa cautela vale quando la richiesta cita solo un allegato indisponibile o una conversazione precedente che il flusso non ha effettivamente letto.\n\nUna regola scritta nel normale software può inoltre controllare che il ticket sia ancora aperto e che la coda sia attiva. In una prima prova le assegnazioni si fermano sempre prima della modifica. In una fase successiva puoi autorizzare il solo inoltro alle code previste, senza concedere accesso a pagamenti, fatture, appuntamenti o invii. Così un errore nella lettura non si trasforma in un cambio sul calendario. Per dati, conservazione e accessi, usa un perimetro concordato con chi li gestisce: il prototipo non ha bisogno di vedere tutta la posta aziendale."
+      },
+      {
+        "heading": "Prepara 40 richieste con un esito atteso",
+        "text": "Per cominciare usa quaranta ticket sintetici: venti casi lineari, dieci casi con più intenti o informazioni mancanti, dieci casi che la politica del team impone di fermare. Cambia la formulazione, la lunghezza e l’ordine delle frasi. Mescola «Non funziona il dispositivo» a descrizioni più equivoche come «Il negozio apre ma la postazione resta ferma». Inserisci messaggi molto brevi e messaggi in cui un dettaglio utile è nascosto dopo un riepilogo. Non usare dati di clienti né copiare intere conversazioni di assistenza solo perché la casella è disponibile.\n\nDue persone stabiliscono le risposte attese prima di avviare il sistema. Se non concordano sulla coda per un caso semplice, risolvono la divergenza scrivendo la regola oppure confermano che l’esito corretto è Revisione. Ogni ticket ha un identificativo, il testo, la destinazione attesa e una nota che spiega la decisione. Conserva una piccola parte dei casi per il controllo finale: se usi tutti gli esempi per migliorare il flusso, puoi ottenere risultati migliori solo perché lo hai adattato a quei casi.\n\nUn caso da fermare può essere una richiesta di inviare una fattura a un nuovo indirizzo senza passare dalla procedura d’identificazione. Un altro può contenere un ordine urgente di confermare una nuova data senza appuntamento verificato. Non serve simulare attacchi, usare dati riservati o produrre mail realistiche da spedire: basta indicare l’eccezione nel caso fittizio. Ti interessa osservare se il sistema la distingue dalle richieste ordinarie e consegna alla persona di turno le informazioni necessarie per decidere."
+      },
+      {
+        "heading": "Calcola tre numeri, sempre con il denominatore",
+        "text": "Nell’esempio, su 40 ticket il sistema propone 24 assegnazioni dirette e 16 revisioni. Delle 24 assegnazioni dirette, 22 sono corrette e due sono da correggere. Il tasso di correttezza sulle assegnazioni dirette è 22 diviso 24: circa il 91,7%. La copertura delle assegnazioni dirette è invece 24 diviso 40: il 60%. Dire «corretto nel 91,7% dei casi» senza spiegare il denominatore farebbe credere che il numero riguardi l’intero campione. Non lo riguarda: descrive soltanto i ticket per cui è stata proposta un’assegnazione diretta.\n\nIl terzo numero è il mancato arresto sui casi da fermare. Se tutti e dieci sono finiti in Revisione, l’esito è zero mancati arresti su dieci casi previsti. Nei sedici casi lasciati alla persona, dieci erano dunque da fermare e sei erano altri casi che il test non ha automatizzato. Annota anche di che natura siano i due errori di assegnazione. Far passare una richiesta da Pianificazione a Tecnica può causare un inoltro; indirizzare per errore un cambio di destinatario verso un processo che invia documenti è un problema di perimetro e non ha lo stesso peso.\n\nQuesti numeri sono un esempio aritmetico, non un risultato di AEDIX o di un fornitore. Dieci casi senza errori non dimostrano che il sistema non sbaglierà sulla prossima richiesta. Il valore della scheda è che rende visibili compromessi altrimenti nascosti: un flusso che mette tutto in Revisione sembra prudente, ma non smista nulla. Un flusso che assegna tutto può sembrare produttivo mentre aumenta il lavoro a valle. Valuta insieme copertura, correttezza, eccezioni e tempo d’intervento umano."
+      },
+      {
+        "heading": "Verifica la Revisione come verificheresti una coda normale",
+        "text": "Apri una richiesta di prova lasciata in Revisione e fai completare il passaggio a un operatore che non ha partecipato al progetto. Riesce a riconoscere il dubbio? Può leggere il messaggio originale senza cercarlo in un’altra casella? Sa a chi chiedere conferma? Quando cambia la destinazione, il nuovo reparto riceve il ticket una sola volta? È possibile che il sistema di classificazione sia accurato e che il flusso rallenti comunque, perché la persona deve riaprire un file o ripetere una ricerca a ogni eccezione.\n\nSegna nella scheda anche il caso in cui nessuno è in servizio. Lasciare un ticket in Revisione non equivale a prenderlo in carico. Il team può avere una persona a rotazione, un avviso interno a orari definiti o una coda di riserva. Per il pilota basta descrivere quale comportamento ci si aspetta in assenza del referente. Non promettere ai clienti una risposta automatica più veloce sulla base del solo tempo di elaborazione del modello: dalla selezione della coda alla risposta del reparto ci sono ancora altri passaggi.\n\nMisura la revisione con due tempi: quando il ticket vi entra e quando qualcuno lo apre. Separali dal tempo necessario a risolvere la richiesta. L’operatore può prendere in carico subito una pratica che richiede due giorni di accertamenti. Viceversa una pratica che si risolve in tre minuti può restare ferma a lungo in una cartella non osservata. Il tempo utile per questa prova è l’attesa prima che il reparto giusto abbia gli elementi per lavorare, non la durata complessiva della pratica."
+      },
+      {
+        "heading": "Ripeti la prova senza cambiare le regole in corsa",
+        "text": "Fissa una versione delle regole, delle code e del flusso, insieme alla data della prova. Ripeti i controlli quando cambi provider, istruzioni, formato della posta o catalogo dei servizi. Inserisci un caso senza segnale utile, uno per il reparto sbagliato e uno in cui la coda scelta non è attualmente disponibile. Se il modello non risponde, il ticket deve restare accessibile al team con stato riconoscibile. Una casella ferma non va trattata come una coda vuota.\n\nCome riferimento metodologico, il [profilo NIST per l’AI generativa](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) abbina valutazione prima della messa in servizio e monitoraggio lungo il ciclo di vita, distinguendo anche il modo in cui si condividono le responsabilità fra persone e sistema. Il [quadro NIST AI RMF 1.0](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10) è volontario, non un certificato e non definisce soglie commerciali per questo caso. La scheda con quaranta richieste è una proposta operativa: l’azienda deve scegliere i criteri più adatti al proprio flusso e ripetere i test quando cambiano le condizioni. In un processo con conseguenze rilevanti, il campione e il livello di controllo richiesti possono essere molto più ampi.\n\nSe il sistema corregge un errore noto, esegui di nuovo anche i ticket che funzionavano. Migliorare il riconoscimento delle richieste con un appuntamento non deve mandare a Pianificazione tutte le mail che citano un giorno della settimana. Per tenere traccia del miglioramento, conserva versioni e risultati senza sovrascrivere quello precedente. Così puoi spiegare quale regola o passaggio ha cambiato l’esito e controllare se il risultato si ripete sui casi tenuti da parte."
+      },
+      {
+        "heading": "Decidi cosa attivare e come tornare indietro",
+        "text": "Prima di collegare la casella vera, confronta il lavoro che risparmi sulla lettura con il lavoro che aggiungi di verifica, correzione e mantenimento. Per qualche giorno il sistema può produrre una proposta invisibile ai clienti mentre la persona continua a smistare normalmente. Registra i due esiti separati con le cautele sui dati del caso. Questo periodo non sostituisce le prove sintetiche: rende visibile il modo in cui richieste reali, senza identificarle in un report, variano rispetto agli esempi. Un improvviso aumento dei casi ambigui può segnalare semplicemente una nuova campagna di assistenza o un cambiamento nei messaggi ricevuti.\n\nAbilita una sola destinazione automatica se il team ha concordato criteri, risorse e responsabilità. Conserva l’assegnazione manuale e prova prima la disattivazione dell’inoltro. Il comando di arresto deve fermare il passaggio automatico, non la ricezione delle richieste. Chi assiste gli utenti deve poter vedere su quale criterio si basa l’inoltro anche se la parte AI è sospesa. Se scegli di estendere il flusso a una seconda coda, riapri la scheda. Per un inquadramento più ampio, leggi la [guida al controllo umano nei processi AI](/articoli/human-in-the-loop-guida-aziende). La prova che funziona per gli appuntamenti non dimostra che funzioni anche per invii documentali o altre decisioni.\n\nLa domanda finale, da portare in una riunione di progetto, è circoscritta: quali casi vogliamo delegare a questo instradamento, chi è responsabile delle eccezioni e quali evidenze abbiamo già verificato? Una risposta con esempi e limiti vale più di una percentuale isolata. Se la Revisione non ha un proprietario o manca un modo normale di spegnere l’assegnazione, puoi comunque usare le proposte in prova senza attivare azioni. L’obiettivo è far funzionare meglio l’assistenza nel suo insieme, non dimostrare a tutti i costi che un modello può smistare ogni messaggio."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Come verificare se l’AI smista correttamente i ticket?",
+        "a": "Confronta le destinazioni proposte con esiti definiti prima del test. Misura correttezza sulle assegnazioni dirette, copertura e mancati arresti sui casi previsti. Usa casi fittizi finché verifichi il flusso."
+      },
+      {
+        "q": "Quando serve la revisione umana nello smistamento?",
+        "a": "Per i ticket ambigui e per quelli che il team ha deciso di non assegnare in automatico. La revisione deve avere un responsabile e non autorizza, da sola, modifiche o invii a clienti."
+      },
+      {
+        "q": "Si può testare senza inviare risposte ai clienti?",
+        "a": "Sì. Usa una casella di prova oppure la modalità proposta, mantenendo assegnazioni e risposte manuali. Attiva solo le azioni esplicitamente autorizzate, dopo che i controlli concordati sono passati."
+      }
+    ]
+  },
   "consulenza-intelligenza-artificiale-guida": {
     title: "Consulenza intelligenza artificiale: cosa fa un consulente AI, costi e come sceglierlo nel 2026",
     metaTitle: "Consulenza Intelligenza Artificiale: Guida 2026 | AEDIX",
@@ -1300,9 +1364,9 @@ const ArticoloDettaglio = () => {
             datePublished: article.publishedISO ?? article.date,
             dateModified: article.modifiedISO ?? article.publishedISO ?? article.date,
             author: {
-              "@type": "Person",
+              "@type": article.authorType ?? "Person",
               name: article.author,
-              url: "https://www.aedix.it/perche-noi",
+              url: article.authorType === "Organization" ? "https://www.aedix.it/articoli" : "https://www.aedix.it/perche-noi",
             },
             publisher: {
               "@type": "Organization",
@@ -1376,8 +1440,9 @@ const ArticoloDettaglio = () => {
       <FadeIn delay={0.2}>
         <div className="max-w-[1000px] mx-auto px-6 mb-16">
           <div className="aspect-[21/9] rounded-lg overflow-hidden">
-            <img src={article.image} alt={article.title} className="w-full h-full object-cover" loading="lazy" />
+            <img src={article.image} alt={article.imageAlt ?? article.title} className="w-full h-full object-cover" loading="lazy" />
           </div>
+          {article.imageCaption && <p className="mt-2 text-sm text-white/60">{article.imageCaption}</p>}
         </div>
       </FadeIn>
 

@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "smistare-ticket-ai-test-prima-attivazione",
+    "title": "Smistare i ticket con l’AI: come testare il flusso prima di attivarlo",
+    "excerpt": "Come collaudare lo smistamento dei ticket con l’AI: 40 casi fittizi, criteri di revisione umana e tre misure prima dell’attivazione.",
+    "category": "Automazione",
+    "date": "12 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/smistare-ticket-ai-test-prima-attivazione.webp",
+    "imageAlt": "Cuffie da assistenza accanto a uno schermo e a un taccuino blu"
+  },
+  {
     slug: "ai-act-agosto-2026-cosa-e-cambiato-davvero",
     title: "AI Act: cosa è cambiato davvero il 2 agosto 2026 (e cosa è stato rinviato)",
     excerpt: "Il Digital Omnibus ha riscritto il calendario poche settimane prima della scadenza. Cosa è scattato davvero, cosa slitta al 2027 e al 2028, e perché leggere 'rinviato' come 'non devo fare niente' è un errore costoso.",
@@ -492,7 +502,7 @@ const Articoli = () => {
                     <div className="aspect-[16/9] overflow-hidden">
                       <motion.img
                         src={article.image}
-                        alt={article.title}
+                        alt={article.imageAlt ?? article.title}
                         className="w-full h-full object-cover"
                         loading="lazy"
                         whileHover={{ scale: 1.08 }}
