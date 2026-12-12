@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "costo-flusso-ai-per-pratica-conclusa",
+    "title": "Costo di un flusso AI: come misurarlo per pratica conclusa",
+    "excerpt": "Confronta il costo di due flussi AI sulle pratiche concluse in tempo: un esempio con 120 schede, ripetizioni, controlli umani e calcoli replicabili.",
+    "category": "AI",
+    "date": "12 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/costo-flusso-ai-per-pratica-conclusa.webp",
+    "imageAlt": "Tecnico alla scrivania con portatile e schede prodotto in un piccolo ufficio industriale"
+  },
+  {
     "slug": "smistare-ticket-ai-test-prima-attivazione",
     "title": "Smistare i ticket con l’AI: come testare il flusso prima di attivarlo",
     "excerpt": "Come collaudare lo smistamento dei ticket con l’AI: 40 casi fittizi, criteri di revisione umana e tre misure prima dell’attivazione.",
