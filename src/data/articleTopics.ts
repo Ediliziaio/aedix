@@ -9,7 +9,7 @@ export const articleTopics = [
     id: "automazione",
     title: "Automatizzare con controllo umano",
     description: "Dalle conversazioni WhatsApp agli agenti collegati ai dati aziendali.",
-    slugs: ["whatsapp-business-ai-pmi-italiane", "agenti-ai-per-pmi-cosa-sono-e-come-usarli", "agenti-ai-vs-chatbot", "rag-retrieval-augmented-generation-spiegato", "sistema-ai-ibrido-cose-e-come-funziona", "human-in-the-loop-guida-aziende", "intelligenza-artificiale-in-azienda-esempi", "automazione-processi-aziendali", "come-costruire-agente-ai-aziendale-7-giorni", "prompt-engineering-imprenditori-italiani-guida-completa"],
+    slugs: ["smistare-ticket-ai-test-prima-attivazione", "whatsapp-business-ai-pmi-italiane", "agenti-ai-per-pmi-cosa-sono-e-come-usarli", "agenti-ai-vs-chatbot", "rag-retrieval-augmented-generation-spiegato", "sistema-ai-ibrido-cose-e-come-funziona", "human-in-the-loop-guida-aziende", "intelligenza-artificiale-in-azienda-esempi", "automazione-processi-aziendali", "come-costruire-agente-ai-aziendale-7-giorni", "prompt-engineering-imprenditori-italiani-guida-completa"],
   },
   {
     id: "costi",
