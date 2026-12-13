@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "flussi-ai-evitare-azioni-doppie",
+    "title": "Come evitare azioni doppie quando un flusso AI riprova",
+    "category": "Automazione",
+    "date": "13 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/flussi-ai-evitare-azioni-doppie.webp",
+    "imageAlt": "Due documenti di lavoro accanto a un unico collo in un ufficio logistico",
+    "excerpt": "Come usare un identificativo stabile e verificare gli esiti prima di riprovare un’azione con l’AI. Esempio: otto tentativi per cinque ritiri."
+  },
+  {
     "slug": "aggiornare-modello-ai-test-regressione",
     "title": "Aggiornare un modello AI: come testare le regressioni",
     "category": "Automazione",
