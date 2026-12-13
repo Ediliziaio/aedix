@@ -38,8 +38,8 @@ const articleContent: Record<string, {
     "metaTitle": "Aggiornare un modello AI: come testare le regressioni | AEDIX",
     "metaDescription": "Confronta due versioni di un modello AI sulle stesse richieste. Una prova con 80 casi mostra quando un punteggio migliore non basta per il rilascio.",
     "publishedISO": "2026-12-13",
-    "author": "Redazione AEDIX",
-    "authorType": "Organization",
+    "author": "Florin Andriciuc",
+    "authorType": "Person",
     "imageCaption": "Immagine illustrativa generata con l’AI.",
     "intro": "Per aggiornare un modello AI senza perdere qualità, prova la versione attuale e quella candidata sugli stessi casi prima del rilascio. Conta gli errori nuovi per tipo di richiesta e blocca il passaggio se compare un errore critico non segnalato, anche quando il totale migliora. Verifica inoltre che la configurazione precedente possa essere ripristinata senza perdere le richieste già in lavorazione.",
     "sections": [
