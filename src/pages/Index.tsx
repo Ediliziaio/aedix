@@ -254,8 +254,8 @@ const Index = () => {
   return (
     <>
       <SEO
-        title="Sistemi AI Ibridi per Aziende — AEDIX"
-        description="Il 95% dei pilot AI non arriva in produzione. AEDIX costruisce sistemi ibridi: software verticale, agenti AI e supervisione umana. Conformi AI Act, misurabili."
+        title="Consulenza AI per aziende e sviluppo software | AEDIX"
+        description="Automazione dei processi aziendali, agenti AI e software su misura. Valuta il primo progetto con un test su documenti reali e criteri di verifica condivisi."
         path="/"
         jsonLd={[
           // WebSite e Organization sono già nel <head> statico di index.html —
@@ -986,7 +986,12 @@ const Index = () => {
              ════════════════════════════════════════════════════ */}
           <PriorityPaths />
 
-          <section id="cta-finale" className="relative py-20 sm:py-28 lg:py-40 px-6 lg:px-12 text-center overflow-hidden">
+          <section className="mx-auto max-w-3xl px-6 py-10" aria-labelledby="esempio-operativo">
+              <h2 id="esempio-operativo" className="text-2xl font-bold leading-tight">Quale processo conviene automatizzare per primo?</h2>
+              <p className="my-4 leading-relaxed">Prendiamo un ufficio acquisti che riceve conferme d’ordine in PDF. Prima di affidare il lavoro a un agente AI, scegli 30 ordini già verificati. Includi una consegna frazionata, un codice sostituito e una quantità espressa in confezioni anziché in pezzi.</p><p className="my-4 leading-relaxed">Fai estrarre codice, quantità e data. Confronta ogni riga con l’ordine originale e misura quanti minuti servono per controllare le eccezioni. Un campo mancante deve restare in sospeso. Nel test, solo il responsabile può approvare una modifica al gestionale.</p><p className="my-4 leading-relaxed">Porta al primo incontro due documenti anonimizzati e la regola che usi per risolvere una differenza. Servono per definire un test ripetibile e stimare il lavoro di integrazione.</p>
+              <a className="font-semibold underline underline-offset-4" href="/contatti">Proponi un processo da valutare</a>
+            </section>
+            <section id="cta-finale" className="relative py-20 sm:py-28 lg:py-40 px-6 lg:px-12 text-center overflow-hidden">
             {/* Multi-layer gradient background */}
             <div className="absolute inset-0">
               <div
