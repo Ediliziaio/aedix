@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "aggiornare-modello-ai-test-regressione",
+    "title": "Aggiornare un modello AI: come testare le regressioni",
+    "category": "Automazione",
+    "date": "13 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/aggiornare-modello-ai-test-regressione.webp",
+    "imageAlt": "Mani che confrontano due documenti su un tavolo da lavoro in un ufficio",
+    "excerpt": "Confronta due versioni di un modello AI sulle stesse richieste. Una prova con 80 casi mostra quando un punteggio migliore non basta per il rilascio."
+  },
+  {
     "slug": "costo-flusso-ai-per-pratica-conclusa",
     "title": "Costo di un flusso AI: come misurarlo per pratica conclusa",
     "excerpt": "Confronta il costo di due flussi AI sulle pratiche concluse in tempo: un esempio con 120 schede, ripetizioni, controlli umani e calcoli replicabili.",
