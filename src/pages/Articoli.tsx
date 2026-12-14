@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "estrarre-dati-pdf-ai-gestionale",
+    "title": "Estrarre dati dai PDF con l’AI prima di importarli nel gestionale",
+    "category": "Automazione",
+    "date": "14 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/estrarre-dati-pdf-ai-gestionale.webp",
+    "imageAlt": "Una persona controlla un ordine stampato accanto al portatile in un ufficio",
+    "excerpt": "Come verificare campi, pagina fonte e soglie prima di importare dati da PDF nel gestionale. Esempio con 40 documenti fittizi."
+  },
+  {
     "slug": "flussi-ai-evitare-azioni-doppie",
     "title": "Come evitare azioni doppie quando un flusso AI riprova",
     "category": "Automazione",
