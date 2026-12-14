@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "trascrizione-ai-verbali-aziendali",
+    "title": "Trascrizione AI per verbali aziendali: come valutarla",
+    "category": "Automazione",
+    "date": "14 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/trascrizione-ai-verbali-aziendali.webp",
+    "imageAlt": "Microfono da riunione su un tavolo con appunti e un portatile",
+    "excerpt": "Come testare la trascrizione AI per verbali aziendali: parole, impegni, responsabilità e tempo di revisione. Esempio verificabile su otto riunioni simulate."
+  },
+  {
     "slug": "estrarre-dati-pdf-ai-gestionale",
     "title": "Estrarre dati dai PDF con l’AI prima di importarli nel gestionale",
     "category": "Automazione",
