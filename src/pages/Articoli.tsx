@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "assistente-ai-procedure-aziendali-verifica-fonti",
+    "title": "Assistente AI per procedure aziendali: come verificare le fonti",
+    "category": "Automazione",
+    "date": "15 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/assistente-ai-procedure-aziendali-verifica-fonti.webp",
+    "imageAlt": "Raccoglitori d’archivio con una cartellina verde estratta sul ripiano",
+    "excerpt": "Come collaudare un assistente AI per procedure aziendali: revisione applicabile, citazioni verificabili e risposte prudenti. Esempio pratico con 20 domande."
+  },
+  {
     "slug": "trascrizione-ai-verbali-aziendali",
     "title": "Trascrizione AI per verbali aziendali: come valutarla",
     "category": "Automazione",
