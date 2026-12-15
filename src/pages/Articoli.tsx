@@ -299,8 +299,8 @@ const articles = [
   },
   {
     slug: "gdpr-ai-pmi-italiane-guida-2026",
-    title: "GDPR e AI: la guida pratica per PMI italiane nel 2026",
-    excerpt: "Usi AI nella tua PMI? Devi rispettare GDPR + AI Act insieme. Cosa fare in pratica per essere compliant nel 2026 — checklist, costi, sanzioni reali.",
+    title: "AI e dati personali nelle PMI: come preparare la verifica GDPR",
+    excerpt: "Un esempio di inventario per descrivere quali dati entrano nel sistema AI, chi li riceve e come documentare la verifica del progetto.",
     category: "Strategia",
     date: "6 Mag 2026",
     readTime: "11 min",
@@ -309,7 +309,7 @@ const articles = [
   {
   "slug": "whatsapp-business-ai-pmi-italiane",
   "title": "WhatsApp Business e AI per PMI: progettare risposte affidabili",
-  "excerpt": "WhatsApp Business e AI per PMI: prepara fonti affidabili, passaggi all’operatore e prove misurabili. Una guida per valutare servizio e fornitori.",
+  "excerpt": "Come gestire richieste ambigue, passaggi all’operatore e conferme di appuntamento su WhatsApp Business con una prova pratica.",
   "category": "Marketing",
   "date": "5 Mag 2026",
   "readTime": "12 min",
@@ -362,8 +362,8 @@ const articles = [
   },
   {
     slug: "5-processi-pmi-italiana-automatizzare-oggi",
-    title: "5 Processi che Ogni PMI Italiana Può Automatizzare Oggi con l'AI",
-    excerpt: "Il 60% delle attività nelle PMI è automatizzabile oggi — non tra 5 anni. Dalla risposta clienti alla fatturazione: ecco i 5 processi da attivare subito, con esempi reali e ROI medio 3.8x.",
+    title: "Cinque processi da automatizzare in una PMI: da quale partire",
+    excerpt: "Confronta ordini, email e pratiche per frequenza, tempo e costo degli errori. Scegli una prima prova con un risultato misurabile.",
     category: "Automazione",
     date: "29 Mar 2026",
     readTime: "7 min",
@@ -371,8 +371,8 @@ const articles = [
   },
   {
     slug: "agenti-ai-per-pmi-cosa-sono-e-come-usarli",
-    title: "Agenti AI per PMI: Cosa Sono e Come Usarli nella Tua Azienda",
-    excerpt: "Non sono chatbot. Gli agenti AI ragionano, prendono decisioni e agiscono. Consulenza, retail, immobiliare, manifatturiero: i casi reali che dimostrano come funzionano nelle PMI italiane.",
+    title: "Agenti AI per PMI: quali azioni delegare e come verificarle",
+    excerpt: "Come provare un agente AI su ordini e richieste dei clienti, definire le operazioni consentite e verificare quando serve una persona.",
     category: "AI",
     date: "29 Mar 2026",
     readTime: "9 min",
@@ -389,8 +389,8 @@ const articles = [
   },
   {
     slug: "automazione-processi-aziendali",
-    title: "Automazione dei processi: da 8 ore a 8 minuti",
-    excerpt: "44 workflow automatizzati, zero errori umani. Come abbiamo ridotto del 93% il tempo di gestione amministrativa nelle imprese edili.",
+    title: "Automazione dei processi aziendali: misurare il tempo risparmiato",
+    excerpt: "Come calcolare il tempo netto recuperato su ordini e documenti includendo eccezioni, verifiche e manutenzione del flusso.",
     category: "Automazione",
     date: "8 Mar 2026",
     readTime: "5 min",
@@ -398,8 +398,8 @@ const articles = [
   },
   {
     slug: "marketing-performance-edilizia",
-    title: "Marketing a performance: perché il canone fisso è morto",
-    excerpt: "Le agenzie tradizionali ti chiedono €3.000/mese senza garanzie. Noi lavoriamo a commissione sulle vendite chiuse. Ecco perché funziona meglio.",
+    title: "Marketing a performance in edilizia: calcolare il costo per commessa",
+    excerpt: "Confronta canone e provvigione su lavori firmati, incassi e costi pubblicitari. Un esempio per calcolare il punto di pareggio.",
     category: "Marketing",
     date: "1 Mar 2026",
     readTime: "6 min",

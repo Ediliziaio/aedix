@@ -107,6 +107,11 @@ const Contatti = () => {
               {/* Porta al CRM la campagna di provenienza (UTM, gclid, fbclid).
                   Niente wrapper bianco: sfondo e arrotondamento sono sull'iframe,
                   così durante il caricamento non appare un blocco bianco vuoto. */}
+              <div className="mb-6 rounded-xl border border-white/15 p-5">
+                <h2 className="mb-2 font-semibold">Un esempio di richiesta per la prima consulenza</h2>
+                <p className="text-sm leading-relaxed">“Riceviamo 40 ordini via email a settimana. Due persone copiano i dati nel gestionale e spesso manca il codice prodotto. Vorremmo controllare solo le eccezioni prima della conferma.”</p>
+                <p className="mt-3 text-sm">Usa quantità indicative e ometti dati dei clienti. Se devi ancora scegliere l’attività, <Link to="/strumenti/valutazione-processo-ai" className="underline">valuta il processo da automatizzare</Link>.</p>
+              </div>
               <EicLeadForm slug="aedix" eager />
             </FadeIn>
 
