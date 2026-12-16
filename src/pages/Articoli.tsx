@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "ai-batch-o-risposta-immediata",
+    "title": "AI in batch o risposta immediata? Come scegliere per un flusso aziendale",
+    "category": "Automazione",
+    "date": "16 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/ai-batch-o-risposta-immediata.webp",
+    "imageAlt": "Cartelline di carta in un vassoio e un portatile chiuso su una scrivania",
+    "excerpt": "Risposta immediata, coda o batch AI? Scegli in base alla scadenza, con un esempio di 600 schede, esiti parziali e controlli prima della consegna."
+  },
+  {
     "slug": "output-json-ai-campi-mancanti-aggiornare-record",
     "title": "Output JSON dell’AI: campi mancanti, null e zero nel gestionale",
     "category": "Automazione",
