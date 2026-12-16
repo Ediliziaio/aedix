@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "output-json-ai-campi-mancanti-aggiornare-record",
+    "title": "Output JSON dell’AI: campi mancanti, null e zero nel gestionale",
+    "category": "Automazione",
+    "date": "16 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/output-json-ai-campi-mancanti-aggiornare-record.webp",
+    "imageAlt": "Schede cartacee in fila con uno spazio vuoto su un tavolo di lavoro",
+    "excerpt": "Come distinguere assenza, null e zero negli output JSON dell’AI, prima di aggiornare il gestionale. Un test ripetibile su dodici operazioni simulate."
+  },
+  {
     "slug": "assistente-ai-procedure-aziendali-verifica-fonti",
     "title": "Assistente AI per procedure aziendali: come verificare le fonti",
     "category": "Automazione",
