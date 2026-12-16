@@ -9,7 +9,7 @@ export const articleTopics = [
     id: "automazione",
     title: "Automatizzare con controllo umano",
     description: "Dalle conversazioni WhatsApp agli agenti collegati ai dati aziendali.",
-    slugs: ["output-json-ai-campi-mancanti-aggiornare-record", "assistente-ai-procedure-aziendali-verifica-fonti", "trascrizione-ai-verbali-aziendali", "estrarre-dati-pdf-ai-gestionale", "flussi-ai-evitare-azioni-doppie", "aggiornare-modello-ai-test-regressione", "smistare-ticket-ai-test-prima-attivazione", "whatsapp-business-ai-pmi-italiane", "agenti-ai-per-pmi-cosa-sono-e-come-usarli", "agenti-ai-vs-chatbot", "rag-retrieval-augmented-generation-spiegato", "sistema-ai-ibrido-cose-e-come-funziona", "human-in-the-loop-guida-aziende", "intelligenza-artificiale-in-azienda-esempi", "automazione-processi-aziendali", "come-costruire-agente-ai-aziendale-7-giorni", "prompt-engineering-imprenditori-italiani-guida-completa"],
+    slugs: ["output-json-ai-campi-mancanti-aggiornare-record", "ai-batch-o-risposta-immediata", "assistente-ai-procedure-aziendali-verifica-fonti", "trascrizione-ai-verbali-aziendali", "estrarre-dati-pdf-ai-gestionale", "flussi-ai-evitare-azioni-doppie", "aggiornare-modello-ai-test-regressione", "smistare-ticket-ai-test-prima-attivazione", "whatsapp-business-ai-pmi-italiane", "agenti-ai-per-pmi-cosa-sono-e-come-usarli", "agenti-ai-vs-chatbot", "rag-retrieval-augmented-generation-spiegato", "sistema-ai-ibrido-cose-e-come-funziona", "human-in-the-loop-guida-aziende", "intelligenza-artificiale-in-azienda-esempi", "automazione-processi-aziendali", "come-costruire-agente-ai-aziendale-7-giorni", "prompt-engineering-imprenditori-italiani-guida-completa"],
   },
   {
     id: "costi",
