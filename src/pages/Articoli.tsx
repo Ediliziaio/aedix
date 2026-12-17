@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "kpi-flusso-ai-confronto-mix-pratiche",
+    "title": "KPI di un flusso AI in calo: come confrontare lo stesso mix di pratiche",
+    "category": "Automazione",
+    "date": "17 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/kpi-flusso-ai-confronto-mix-pratiche.webp",
+    "imageAlt": "Cronometro e due pile di cartelline su un tavolo di lavoro.",
+    "excerpt": "Le consegne puntuali possono diminuire anche se ogni classe migliora. Confronta risultati effettivi e risultati a mix fisso prima di cambiare il modello o assegnare più capacità."
+  },
+  {
     "slug": "cambiare-fornitore-ai-prova-ripristino",
     "title": "Cambiare fornitore AI: come provare il ripristino prima della migrazione",
     "category": "Automazione",
