@@ -112,6 +112,12 @@ const Contatti = () => {
                 <p className="text-sm leading-relaxed">“Riceviamo 40 ordini via email a settimana. Due persone copiano i dati nel gestionale e spesso manca il codice prodotto. Vorremmo controllare solo le eccezioni prima della conferma.”</p>
                 <p className="mt-3 text-sm">Usa quantità indicative e ometti dati dei clienti. Se devi ancora scegliere l’attività, <Link to="/strumenti/valutazione-processo-ai" className="underline">valuta il processo da automatizzare</Link>.</p>
               </div>
+              <details className="mb-6 rounded-xl border border-white/15 p-5">
+                <summary className="cursor-pointer font-semibold">Quali dati servono per valutare il tempo risparmiato?</summary>
+                <p className="mt-3 text-sm leading-relaxed">Per una settimana annota quante richieste ricevi, i minuti per gestirne una e quante richiedono correzioni. Con 40 ordini da 6 minuti parti da 4 ore di lavoro.</p>
+                <p className="mt-3 text-sm leading-relaxed">Se in una prova 32 ordini richiedono un minuto di controllo e 8 richiedono ancora 6 minuti, il totale è 80 minuti. Il risparmio ipotetico è 160 minuti, prima di considerare preparazione e supervisione. Indica anche quali decisioni devono restare a una persona.</p>
+                <p className="mt-3 text-sm leading-relaxed">Puoi scriverci questi tre numeri nel messaggio. Per il primo confronto bastano esempi inventati, senza allegare ordini o credenziali.</p>
+              </details>
               <EicLeadForm slug="aedix" eager />
             </FadeIn>
 
