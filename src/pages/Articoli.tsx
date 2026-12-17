@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "cambiare-fornitore-ai-prova-ripristino",
+    "title": "Cambiare fornitore AI: come provare il ripristino prima della migrazione",
+    "category": "Automazione",
+    "date": "17 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/cambiare-fornitore-ai-prova-ripristino.webp",
+    "imageAlt": "Unità di archiviazione e cartelline accanto a un portatile su una scrivania",
+    "excerpt": "Come provare un export prima di cambiare fornitore AI: allegati, cronologia, permessi e un esempio su 24 pratiche sintetiche."
+  },
+  {
     "slug": "ai-batch-o-risposta-immediata",
     "title": "AI in batch o risposta immediata? Come scegliere per un flusso aziendale",
     "category": "Automazione",
