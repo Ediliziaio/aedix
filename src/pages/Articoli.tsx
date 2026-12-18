@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "revisione-umana-ai-suggerimento-prima-dopo",
+    "title": "Revisione umana dell’AI: mostrare il suggerimento prima o dopo?",
+    "category": "Automazione",
+    "date": "18 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/revisione-umana-ai-suggerimento-prima-dopo.webp",
+    "imageAlt": "Una revisora confronta documenti e appunti davanti a un portatile in ufficio.",
+    "excerpt": "Mostrare subito il suggerimento o raccogliere un primo giudizio? Confronta errori accettati, decisioni corrette e tempi con una prova aziendale."
+  },
+  {
     "slug": "kpi-flusso-ai-confronto-mix-pratiche",
     "title": "KPI di un flusso AI in calo: come confrontare lo stesso mix di pratiche",
     "category": "Automazione",
