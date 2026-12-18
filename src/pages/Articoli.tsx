@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "schede-prodotto-ai-varianti-catalogo",
+    "title": "Come usare l’AI per le schede prodotto senza confondere le varianti",
+    "category": "Automazione",
+    "date": "18 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/schede-prodotto-ai-varianti-catalogo.webp",
+    "imageAlt": "Tre zaini di tela in verde oliva e blu, in due diverse dimensioni.",
+    "excerpt": "Come controllare descrizioni AI, SKU, foto e pagina della variante prima di pubblicare schede prodotto: un test ripetibile su sei articoli fittizi."
+  },
+  {
     "slug": "revisione-umana-ai-suggerimento-prima-dopo",
     "title": "Revisione umana dell’AI: mostrare il suggerimento prima o dopo?",
     "category": "Automazione",
