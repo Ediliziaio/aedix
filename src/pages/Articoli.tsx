@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "ai-importare-date-importi-formati-locali",
+    "title": "AI e importazione dati: come verificare date e importi con formati diversi",
+    "category": "Automazione",
+    "date": "19 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/ai-importare-date-importi-formati-locali.webp",
+    "imageAlt": "Due ruote a dischi di rame e smalto in ordine invertito, separate da una striscia di carta.",
+    "excerpt": "Date e importi possono essere trascritti bene e interpretati male. Un test su sei righe per controllare i formati locali prima dell’importazione."
+  },
+  {
     "slug": "cache-risposte-ai-quando-riusare",
     "title": "Cache delle risposte AI: quando puoi riusare una risposta?",
     "category": "Automazione",
