@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "cache-risposte-ai-quando-riusare",
+    "title": "Cache delle risposte AI: quando puoi riusare una risposta?",
+    "category": "Automazione",
+    "date": "19 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/cache-risposte-ai-quando-riusare.webp",
+    "imageAlt": "Una mano solleva una scheda con linguetta color ruggine da un archivio metallico, accanto a una scheda chiara.",
+    "excerpt": "Domande simili non bastano per riusare una risposta AI. Verifica contesto, versione delle fonti e dati aggiornati con un test su 40 richieste fittizie."
+  },
+  {
     "slug": "schede-prodotto-ai-varianti-catalogo",
     "title": "Come usare l’AI per le schede prodotto senza confondere le varianti",
     "category": "Automazione",
