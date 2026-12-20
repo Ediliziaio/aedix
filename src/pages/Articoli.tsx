@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "slug": "passaggio-chatbot-ai-operatore-presa-in-carico",
+    "title": "Dal chatbot AI all’operatore: quando la pratica è davvero presa in carico?",
+    "category": "Automazione",
+    "date": "20 Dic 2026",
+    "readTime": "11 min",
+    "image": "https://www.aedix.it/images/articoli/passaggio-chatbot-ai-operatore-presa-in-carico.webp",
+    "imageAlt": "Due persone afferrano la stessa cartellina mentre se la passano tra due scrivanie.",
+    "excerpt": "Un passaggio richiesto, una pratica in coda e un operatore che la accetta sono tre eventi distinti. Ecco come verificarli."
+  },
+  {
     "slug": "ai-importare-date-importi-formati-locali",
     "title": "AI e importazione dati: come verificare date e importi con formati diversi",
     "category": "Automazione",
