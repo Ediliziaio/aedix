@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "title": "Approvazione di un’azione AI: quando va chiesta di nuovo?",
+    "category": "Automazione",
+    "date": "21 Dic 2026",
+    "readTime": "10 min",
+    "image": "https://www.aedix.it/images/articoli/approvazione-azione-ai-quando-chiederla-di-nuovo.webp",
+    "imageAlt": "Cartoncini sovrapposti, separati da una linguetta arancione, accanto a un timbro.",
+    "slug": "approvazione-azione-ai-quando-chiederla-di-nuovo",
+    "excerpt": "Un’azione AI è stata approvata, ma nel frattempo cambiano importo, sede o permessi. Quali modifiche richiedono un nuovo via libera, con sei casi di prova."
+  },
+  {
     "slug": "passaggio-chatbot-ai-operatore-presa-in-carico",
     "title": "Dal chatbot AI all’operatore: quando la pratica è davvero presa in carico?",
     "category": "Automazione",
