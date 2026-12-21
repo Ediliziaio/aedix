@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "title": "Tabelle PDF su più pagine con AI: quando unire le righe?",
+    "category": "Automazione",
+    "date": "21 Dic 2026",
+    "readTime": "10 min",
+    "image": "https://www.aedix.it/images/articoli/tabelle-pdf-piu-pagine-ai-verifica-righe.webp",
+    "imageAlt": "Due pagine affiancate e una matita che indica il punto di passaggio di una riga.",
+    "slug": "tabelle-pdf-piu-pagine-ai-verifica-righe",
+    "excerpt": "Controlla se una tabella PDF continua davvero, escludi riporti e totali e conserva i riferimenti alle pagine prima di importare le righe."
+  },
+  {
     "title": "Approvazione di un’azione AI: quando va chiesta di nuovo?",
     "category": "Automazione",
     "date": "21 Dic 2026",
