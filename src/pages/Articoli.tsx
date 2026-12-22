@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "title": "Assistente AI aziendale: ricerca senza risultati o fonte non raggiungibile?",
+    "category": "Automazione",
+    "date": "22 Dic 2026",
+    "readTime": "12 min",
+    "image": "https://www.aedix.it/images/articoli/assistente-ai-ricerca-vuota-fonte-indisponibile.webp",
+    "imageAlt": "Tre vaschette portadocumenti, una vuota, una coperta e una con un foglio e una lente.",
+    "slug": "assistente-ai-ricerca-vuota-fonte-indisponibile",
+    "excerpt": "Distingui una ricerca vuota da un archivio non raggiungibile e da una risposta non sostenuta: quattro prove e indicazioni per progettare la schermata."
+  },
+  {
     "title": "Tabelle PDF su più pagine con AI: quando unire le righe?",
     "category": "Automazione",
     "date": "21 Dic 2026",
