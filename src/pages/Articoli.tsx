@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "title": "Automazione AI: quante eccezioni riesce a chiudere il revisore entro la scadenza?",
+    "category": "Automazione",
+    "date": "22 Dic 2026",
+    "readTime": "12 min",
+    "image": "https://www.aedix.it/images/articoli/automazione-ai-capacita-revisore-eccezioni-scadenza.webp",
+    "imageAlt": "Una mano si avvicina a un orologio da tavolo, con due schede di lavoro e un portatile chiuso.",
+    "slug": "automazione-ai-capacita-revisore-eccezioni-scadenza",
+    "excerpt": "Calcola se il revisore autorizzato riesce a chiudere le eccezioni prima della scadenza, con un esempio di 20 pratiche e 75 minuti disponibili."
+  },
+  {
     "title": "Assistente AI aziendale: ricerca senza risultati o fonte non raggiungibile?",
     "category": "Automazione",
     "date": "22 Dic 2026",
