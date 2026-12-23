@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "title": "Assistente AI lento: come misurare il tempo di risposta che conta davvero",
+    "category": "Automazione",
+    "date": "23 Dic 2026",
+    "readTime": "13 min",
+    "image": "https://www.aedix.it/images/articoli/assistente-ai-lento-misurare-tempo-risposta-p95.webp",
+    "imageAlt": "Cronometro digitale accanto alla tastiera e alla schermata sfocata di una chat su un portatile.",
+    "slug": "assistente-ai-lento-misurare-tempo-risposta-p95",
+    "excerpt": "Misura prima risposta utile, completamento, p50, p95 ed errori di un assistente AI con due prove dimostrative e criteri di qualità."
+  },
+  {
     "title": "Assistente AI aziendale: come verificare che ogni ruolo veda solo i documenti autorizzati",
     "category": "Automazione",
     "date": "23 Dic 2026",
