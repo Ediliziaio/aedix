@@ -21,6 +21,16 @@ const categories = ["Tutti", "Enterprise", "AI", "PMI", "Automazione", "Marketin
 
 const articles = [
   {
+    "title": "Assistente AI aziendale: come verificare che ogni ruolo veda solo i documenti autorizzati",
+    "category": "Automazione",
+    "date": "23 Dic 2026",
+    "readTime": "13 min",
+    "image": "https://www.aedix.it/images/articoli/assistente-ai-permessi-documenti-ruoli.webp",
+    "imageAlt": "Un armadietto metallico aperto con una cartellina e uno chiuso accanto a una chiave.",
+    "slug": "assistente-ai-permessi-documenti-ruoli",
+    "excerpt": "Collauda i permessi documentali di un assistente AI con due ruoli, quattro documenti fittizi, la stessa domanda e una prova di revoca."
+  },
+  {
     "title": "Automazione AI: quante eccezioni riesce a chiudere il revisore entro la scadenza?",
     "category": "Automazione",
     "date": "22 Dic 2026",
