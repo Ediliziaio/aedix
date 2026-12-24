@@ -6,7 +6,10 @@
 // Il blocco tra <!-- ssg-head-start --> e <!-- ssg-head-end --> del template
 // viene sostituito con i tag della pagina; JSON-LD statici, GA e font restano.
 //
-// Su Vercel i file generati hanno precedenza sulla rewrite SPA (filesystem-first).
+// Su Vercel non c'è più una rewrite che manda ogni indirizzo alla home: una
+// pagina che non esiste riceve dist/404.html con stato 404. Quindi ogni route
+// nuova deve stare nelle sitemap oppure in ROUTE_FUORI_SITEMAP, altrimenti
+// aprendola direttamente si riceve un 404.
 
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
@@ -23,6 +26,14 @@ for (const file of ["sitemap.xml", "sitemap-articles.xml"]) {
     routes.add(m[1].replace(/\/$/, "") || "/");
   }
 }
+
+// Pagine vere ma da non far indicizzare: si generano, senza metterle in sitemap.
+const ROUTE_FUORI_SITEMAP = ["/grazie"];
+for (const route of ROUTE_FUORI_SITEMAP) routes.add(route);
+
+// La pagina di errore: Vercel la serve con stato 404 da dist/404.html.
+const ROUTE_404 = "/404";
+routes.add(ROUTE_404);
 
 // ── 2. Template e bundle SSR ─────────────────────────────────────────────────
 const template = readFileSync(resolve(dist, "index.html"), "utf-8");
@@ -62,6 +73,12 @@ for (const route of [...routes].sort()) {
     const html = template
       .replace(new RegExp(`${START}[\\s\\S]*?${END}`), head)
       .replace('<div id="root"></div>', `<div id="root">${fixMotionStyles(appHtml)}</div>`);
+
+    if (route === ROUTE_404) {
+      writeFileSync(resolve(dist, "404.html"), html);
+      ok++;
+      continue;
+    }
 
     const outDir = route === "/" ? dist : resolve(dist, route.slice(1));
     mkdirSync(outDir, { recursive: true });
