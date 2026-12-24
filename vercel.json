@@ -1,5 +1,14 @@
 {
-  "rewrites": [
-    { "source": "/((?!.*\\.).*)", "destination": "/index.html" }
+  "redirects": [
+    {
+      "source": "/progetti",
+      "destination": "/edilizia-in-cloud",
+      "permanent": true
+    },
+    {
+      "source": "/progetti/:slug",
+      "destination": "/edilizia-in-cloud",
+      "permanent": true
+    }
   ]
 }

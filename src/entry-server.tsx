@@ -21,6 +21,7 @@ import Metodo from "./pages/Metodo.tsx";
 import SviluppoSoftwareAI from "./pages/SviluppoSoftwareAI.tsx";
 import Sicurezza from "./pages/Sicurezza.tsx";
 import Gruppo from "./pages/Gruppo.tsx";
+import Grazie from "./pages/Grazie.tsx";
 import Privacy from "./pages/Privacy.tsx";
 import Termini from "./pages/Termini.tsx";
 import NotFound from "./pages/NotFound.tsx";
@@ -49,6 +50,7 @@ export function render(url: string): { appHtml: string; helmet: HelmetServerStat
               <Route path="/gruppo" element={<Gruppo />} />
               <Route path="/articoli" element={<Articoli />} />
               <Route path="/articoli/:slug" element={<ArticoloDettaglio />} />
+              <Route path="/grazie" element={<Grazie />} />
               <Route path="/privacy" element={<Privacy />} />
               <Route path="/termini" element={<Termini />} />
               <Route path="*" element={<NotFound />} />
