@@ -252,6 +252,12 @@ const Servizi = () => (
                 <motion.div className="mb-6 opacity-80" style={{ color: p.color }} whileHover={{ rotate: 12, scale: 1.15 }} transition={{ type: "spring", stiffness: 300 }}>{p.icon}</motion.div>
                 <h2 className="font-display font-bold text-[32px] leading-[1.15] tracking-[-1px] mb-6">{p.title}</h2>
                 <p className="text-[17px] text-[rgba(255,255,255,0.7)] font-light leading-[1.8] mb-8">{p.desc}</p>
+                {i === 0 && <div className="mb-8 space-y-4 leading-relaxed text-white/85">
+                  <h3 className="font-display text-xl font-bold">AI e SaaS verticale per PMI e professionisti</h3>
+                  <p>Un esempio pratico per uno studio tecnico. Arriva un preventivo in PDF. Il software propone le voci, le quantità e i prezzi da associare alla commessa. Il tecnico apre la riga originale, controlla unità di misura e sconti e decide quali dati confermare. Se manca il codice della commessa, il documento resta da assegnare.</p>
+                  <p>Prima di scegliere la piattaforma, prova dieci documenti diversi, compresi uno scansionato e una revisione dello stesso preventivo. Conta i minuti necessari per arrivare al dato verificato, le correzioni manuali e gli eventuali doppioni.</p>
+                  <Link className="inline-block text-primary underline" to="/strumenti/valutazione-processo-ai">Confronta tempi e costi della prova</Link>
+                </div>}
                 <Link to={p.link} className="inline-flex items-center gap-2 text-primary font-semibold text-[14px] uppercase tracking-[1.5px] hover:gap-4 transition-all">
                   {p.linkLabel} <ArrowRight size={16} />
                 </Link>
